@@ -5,7 +5,9 @@
 TOP=../..
 
 include $(TOP)/configure/CONFIG
+ifndef BASE_7_0
 include $(PYDEVSUP)/configure/CONFIG_PY
+endif
 #----------------------------------------
 #  ADD MACRO DEFINITIONS AFTER THIS LINE
 #=============================
@@ -44,7 +46,9 @@ alarmDemo_LIBS += $(EPICS_BASE_IOC_LIBS)
 #===========================
 
 include $(TOP)/configure/RULES
+ifndef BASE_7_0
 include $(PYDEVSUP)/configure/RULES_PY
+endif
 #----------------------------------------
 #  ADD RULES AFTER THIS LINE
 
