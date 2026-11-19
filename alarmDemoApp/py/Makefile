@@ -9,9 +9,6 @@ endif
 PY += alarm.py
 
 include $(TOP)/configure/RULES
-ifndef BASE_7_0
-include $(PYDEVSUP)/configure/RULES_PY
-endif
 #----------------------------------------
 #  ADD RULES AFTER THIS LINE
 
