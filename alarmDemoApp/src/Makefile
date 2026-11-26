@@ -27,6 +27,8 @@ alarmDemo_DBD += pyDevSup.dbd
 
 # Add all the support libraries needed by this IOC
 alarmDemo_LIBS += pyDevSup$(PY_LD_VER)
+alarmDemo_LIBS += $(EPICS_BASE_IOC_LIBS)
+alarmDemo_LDFLAGS_WIN32 += -LIBPATH:$(PY_LIBDIRS)
 
 #USR_SYS_LIBS += python$(PY_LD_VER)
 
